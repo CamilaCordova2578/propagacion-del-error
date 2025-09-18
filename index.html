@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Propagación del Error - Simulaciones Interactivas</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>📊 Propagación del Error</h1>
+    <p>Explora cómo las pequeñas incertidumbres en las mediciones afectan los resultados finales.</p>
+  </header>
+
+  <main>
+    <!-- Ejercicio 1 -->
+    <section class="card">
+      <h2>🧪 Decaimiento del Carbono-14</h2>
+      <p>
+        Ejemplo: El Carbono-14 tiene una vida media de 5730 años.  
+        Se mide que queda el 77.45% del material inicial (con error ±0.01).  
+        Determinar la edad del fósil y la propagación del error.
+      </p>
+      <button onclick="calcularCarbono()">Calcular Ejemplo</button>
+      <div id="resultadoCarbono" class="resultado"></div>
+      <div class="animacion" id="animCarbono"></div>
+
+      <!-- Inputs personalizados -->
+      <h3>🔢 Ingresa tus propios datos:</h3>
+      <label>Vida media (años): <input type="number" id="vidaMedia" value="5730"></label><br>
+      <label>Fracción restante (f): <input type="number" step="0.0001" id="fraccion" value="0.7745"></label><br>
+      <label>Error en f (±): <input type="number" step="0.0001" id="errorF" value="0.01"></label><br>
+      <button onclick="calcularCarbonoCustom()">Calcular con mis datos</button>
+      <div id="resultadoCarbonoCustom" class="resultado"></div>
+    </section>
+
+    <!-- Ejercicio 2 -->
+    <section class="card">
+      <h2>🌡️ Ley de Enfriamiento de Newton</h2>
+      <p>
+        Ejemplo: Un cuerpo con temperatura inicial 98.6°F se encuentra en un cuarto de 69°F.  
+        Después de 1 hora su temperatura baja a 79.5°F (±0.2°F).  
+        Hallar el tiempo de muerte considerando el error de medición.
+      </p>
+      <button onclick="calcularEnfriamiento()">Calcular Ejemplo</button>
+      <div id="resultadoEnfriamiento" class="resultado"></div>
+      <div class="animacion" id="animEnfriamiento"></div>
+
+      <!-- Inputs personalizados -->
+      <h3>🔢 Ingresa tus propios datos:</h3>
+      <label>Temperatura inicial (°F): <input type="number" id="T0" value="98.6"></label><br>
+      <label>Temperatura ambiente (°F): <input type="number" id="Ts" value="69"></label><br>
+      <label>Temp. tras 1 hora (°F): <input type="number" id="T1" value="79.5"></label><br>
+      <label>Error en T1 (± °F): <input type="number" step="0.1" id="dT1" value="0.2"></label><br>
+      <label>Temp. medida forense (°F): <input type="number" id="Tfinal" value="78"></label><br>
+      <button onclick="calcularEnfriamientoCustom()">Calcular con mis datos</button>
+      <div id="resultadoEnfriamientoCustom" class="resultado"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>✨ Proyecto de Simulación: Propagación del Error con HTML, CSS y JS ✨</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
