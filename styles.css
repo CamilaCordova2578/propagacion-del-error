@@ -1,9 +1,7 @@
-/* Estilo general */
 body {
   font-family: "Segoe UI", sans-serif;
-  /* Nuevo degradado azul profundo */
-  background: linear-gradient(135deg, #0a192f, #1e2a4a);
-  color: #e6f1ff; /* Blanco suave */
+  background: linear-gradient(135deg, #4b0082, #8a2be2);
+  color: #f5f5dc; 
   margin: 0;
   padding: 0;
   text-align: center;
@@ -11,13 +9,13 @@ body {
 
 header {
   padding: 30px;
-  background: rgba(18, 29, 48, 0.7); /* Transparencia para dejar ver el fondo */
-  box-shadow: 0px 6px 15px rgba(0,0,0,0.5);
+  background: rgba(75, 0, 130, 0.7); 
+  box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.5);
 }
 
 h1 {
   font-size: 2.5rem;
-  color: #64ffda; /* Verde cian, un color de acento vibrante */
+  color: #ff69b4; 
 }
 
 main {
@@ -31,22 +29,22 @@ main {
 .card {
   width: 90%;
   max-width: 800px; /* Limita el ancho para mejor legibilidad */
-  background: rgba(30, 42, 74, 0.8);
+  background: rgba(138, 43, 226, 0.5);
   padding: 30px;
   border-radius: 20px;
-  border: 1px solid #2e4466; /* Borde sutil */
-  box-shadow: 0px 8px 25px rgba(0,0,0,0.7);
+  border: 1px solid #da70d6; /* Borde sutil */
+  box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.7);
   transition: transform 0.4s ease-in-out;
 }
 
 .card:hover {
   transform: translateY(-5px);
-  box-shadow: 0px 12px 30px rgba(0,0,0,0.8);
+  box-shadow: 0px 12px 30px rgba(0, 0, 0, 0.8);
 }
 
 button {
-  background: #64ffda;
-  color: #0a192f;
+  background: #ff69b4;
+  color: #f5f5dc;
   border: none;
   padding: 12px 24px;
   border-radius: 30px;
@@ -58,8 +56,8 @@ button {
 }
 
 button:hover {
-  background: #1de0c3;
-  box-shadow: 0 0 15px #64ffda;
+  background: #ff1493;
+  box-shadow: 0 0 15px #ff69b4;
   transform: translateY(-2px);
 }
 
@@ -67,70 +65,9 @@ button:hover {
   margin-top: 25px;
   font-size: 1.2rem;
   font-weight: bold;
-  color: #ffb86c; /* Naranja cálido para los resultados */
+  color: #ffd700; /* Dorado para los resultados */
   padding: 15px;
   border-radius: 12px;
-  background: rgba(0,0,0,0.3);
-  border: 1px solid #4a638b;
-}
-
-.error {
-  color: #ff5555; /* Rojo más intenso para los errores */
-  font-size: 1rem;
-  font-style: italic;
-  animation: none; /* Desactivar la animación de parpadeo para evitar distracciones */
-}
-
-/* Inputs mejorados */
-input {
-  margin: 8px;
-  padding: 10px;
-  border-radius: 10px;
-  border: 1px solid #4a638b;
-  text-align: center;
-  width: 150px;
-  background-color: #0a192f;
-  color: #e6f1ff;
-  transition: all 0.3s ease;
-}
-
-input:focus {
-  outline: none;
-  border-color: #64ffda;
-  box-shadow: 0 0 8px rgba(100, 255, 218, 0.5);
-}
-
-label {
-  display: inline-block; /* Para que los inputs y labels estén en la misma línea */
-  margin: 10px 15px;
-  color: #b0c2d6;
-}
-
-.animacion {
-  margin-top: 30px;
-  height: 120px;
-  position: relative;
-  overflow: hidden; /* Oculta cualquier parte de la animación que se salga */
-}
-
-
-
-@keyframes decay {
-  0% { transform: scale(1) translateX(0); opacity: 1; }
-  100% { transform: scale(0.3) translateX(-100px); opacity: 0; }
-}
-
-
-
-@keyframes cool {
-  0% { transform: scale(1) translateY(0); }
-  50% { transform: scale(1.1) translateY(-10px); }
-  100% { transform: scale(1) translateY(0); }
-}
-
-footer {
-  padding: 20px;
-  background: rgba(18, 29, 48, 0.7);
-  margin-top: 40px;
-  color: #b0c2d6;
+  background: rgba(0, 0, 0, 0.3);
+  border: 1px solid 
 }

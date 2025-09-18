@@ -14,8 +14,7 @@ function calcularCarbono() {
     <span class="error">Con error: entre ${tMin.toFixed(0)} y ${tMax.toFixed(0)} años</span>
   `;
   
-  // Llama a la nueva función de animación
-  iniciarAnimacionCarbono();
+ 
 }
 
 function calcularCarbonoCustom() {
@@ -85,8 +84,7 @@ function calcularEnfriamiento() {
     <span class="error">Con error: entre ${tMin.toFixed(2)} h y ${tMax.toFixed(2)} h</span>
   `;
   
-  // Llama a la nueva función de animación
-  iniciarAnimacionEnfriamiento();
+ 
 }
 
 function calcularEnfriamientoCustom() {
@@ -144,8 +142,3 @@ function iniciarAnimacionEnfriamiento() {
     }
 }
 
-// Inicia las animaciones al cargar la página (opcional)
-document.addEventListener('DOMContentLoaded', () => {
-    iniciarAnimacionCarbono();
-    iniciarAnimacionEnfriamiento();
-});
